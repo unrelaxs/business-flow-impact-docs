@@ -5,3 +5,7 @@
 复制本仓库中的 `SKILL.md` 和 `agents/` 到项目的 `.agents/skills/business-flow-impact-docs/`，然后在 Codex 中提出类似请求：
 
 > 先核对代码，梳理订单取消和退款的现有流程，并给出改造片段。把最终版 Markdown 保存到需求文档同目录。
+
+## 示例
+
+[订单取消与退款流程](examples/order-cancellation.md)展示了总体流程、分行的触发入口，以及按文件和方法组织的改造片段。
