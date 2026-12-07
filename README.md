@@ -1,0 +1,7 @@
+# Business Flow Impact Docs
+
+一个用于梳理现有业务流程和盘点需求改动点的 Codex skill。每个流程先分行列出触发入口，再给出代码位置、建议改造片段和简短备注。
+
+复制本仓库中的 `SKILL.md` 和 `agents/` 到项目的 `.agents/skills/business-flow-impact-docs/`，然后在 Codex 中提出类似请求：
+
+> 先核对代码，梳理订单取消和退款的现有流程，并给出改造片段。把最终版 Markdown 保存到需求文档同目录。
